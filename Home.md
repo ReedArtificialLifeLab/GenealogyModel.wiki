@@ -13,7 +13,7 @@ Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but th
 | Age Factor | 0 |
 | Preferential Attachment Factor | 0 |
 | Trait Factor | 1 |
-| Parents: 2 |
+| Parents | 2 |
 | Generations | 15 |
 | Members per Generation | 15 |
 
@@ -30,7 +30,7 @@ Gephi allows for much more flexibility in formatting style, and can handle many 
 | Age Factor | 2 |
 | Preferential Attachment Faction | 1 |
 | Trait Factor | 2  |
-| Parents | 2 |
+| Parents     | 2 |
 | Trait Ratio | 1.5 |
 | Generations | 100 |
 | Members per Generation | 50 |
